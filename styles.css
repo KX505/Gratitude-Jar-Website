@@ -1,0 +1,57 @@
+@font-face {
+  font-family: "Figtree";
+  src: url("./assets/Figtree-VariableFont_wght.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 300 900;
+  font-display: swap;
+}
+
+:root {
+  font-family: "Figtree", sans-serif;
+  color: #252525;
+  background: #fff;
+  font-synthesis: none;
+  -webkit-font-smoothing: antialiased;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+.page { width: min(100% - 48px, 680px); margin-inline: auto; }
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding-block: 36px;
+  border-bottom: 1px solid #e8e8e8;
+}
+.brand { font-size: 17px; font-weight: 600; letter-spacing: -0.025em; }
+nav { display: flex; gap: 24px; }
+a { color: inherit; text-underline-offset: 4px; overflow-wrap: anywhere; }
+nav a { font-size: 15px; color: #666; text-decoration: none; padding-block: 8px; }
+nav a[aria-current="page"] { color: #252525; text-decoration: underline; }
+a:hover { color: #000; text-decoration: underline; }
+a:focus-visible { outline: 2px solid #252525; outline-offset: 5px; border-radius: 2px; }
+main { padding-block: 64px 72px; }
+h1 { font-size: clamp(2.2rem, 6vw, 2.75rem); font-weight: 600; line-height: 1.15; letter-spacing: -0.045em; margin: 0 0 16px; }
+.updated { font-size: 14px; color: #707070; margin: 0 0 44px; }
+h2 { font-size: 21px; font-weight: 600; line-height: 1.4; letter-spacing: -0.02em; margin: 40px 0 14px; }
+p { font-size: 17px; line-height: 1.75; margin: 0 0 18px; overflow-wrap: anywhere; }
+footer { border-top: 1px solid #e8e8e8; padding-block: 24px 40px; font-size: 14px; color: #666; }
+footer a { display: inline-block; padding-block: 8px; }
+.skip-link { position: absolute; top: 8px; left: 8px; padding: 12px; background: white; transform: translateY(-180%); }
+.skip-link:focus { transform: none; }
+@media (max-width: 480px) {
+  .page { width: calc(100% - 40px); }
+  .site-header { padding-block: 24px; }
+  nav { gap: 20px; }
+  main { padding-block: 44px 48px; }
+  p { font-size: 16px; }
+}
+@media print {
+  .site-header, footer, .skip-link { display: none; }
+  .page { width: 100%; }
+  main { padding: 0; }
+  h2 { break-after: avoid; }
+}
